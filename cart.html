@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Shopping Cart | BookVerse</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="announcement">Your next chapter starts here • Free delivery above ₹499 (demo)</div>
+  <header class="wrap nav">
+    <a class="logo" href="index.html">BookVerse<span>.</span></a>
+    <nav aria-label="Main navigation">
+      <a href="index.html">Home</a>
+      <a href="books.html">Explore Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <a class="cart" href="cart.html">Cart (<span id="count">0</span>)</a>
+  </header>
+  <main class="wrap">
+    <section class="page-head"><p class="eyebrow">YOUR READING LIST</p><h1>Shopping cart</h1></section>
+    <section class="cart-layout">
+      <div id="items"></div>
+      <aside class="panel"><h2>Order summary</h2><div id="summary" aria-live="polite"></div>
+        <button class="button" id="checkout">Demo checkout</button>
+        <p id="order-message" role="status"></p><a href="books.html">← Continue shopping</a>
+      </aside>
+    </section>
+  </main>
+  <footer><div class="wrap footer">
+    <div><a class="logo" href="index.html">BookVerse.</a><p>Your next chapter starts here.</p></div>
+    <div><strong>Explore</strong><p><a href="books.html">Books</a> · <a href="contact.html">Contact</a></p></div>
+    <div><strong>B.Tech Mini Project</strong><p>Educational demo • Fictional catalogue</p></div>
+  </div></footer>
+</body>
+</html>
